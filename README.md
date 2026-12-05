@@ -3,7 +3,20 @@
 **Aspiring AI Engineer | Undergraduate Researcher**
 Information & Communication Engineering · Daffodil International University
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/](https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a>   \<a href="[https://github.com/waliulislamnabil-crypto](https://github.com/waliulislamnabil-crypto)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />\</a>   \<a href="[https://www.facebook.com/nabil.islam.71271](https://www.facebook.com/nabil.islam.71271)">\<img src="[https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" alt="Facebook" />\</a>   \<a href="[https://x.com/NABILefts](https://x.com/NABILefts)">\<img src="[https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=flat-square\&logo=x\&logoColor=white)" alt="X" />\</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/waliulislamnabil-crypto">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/nabil.islam.71271">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/NABILefts">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
 
 ---
 
@@ -23,9 +36,19 @@ Interested in building practical AI applications using LLMs, Retrieval-Augmented
 
 ## Tech Stack
 
+
 **Languages & Data**
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="SQL" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn" />   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)" alt="PyTorch" /> \</p>
+```html
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+</p>
+```
 
 **AI & LLM Engineering**
 
