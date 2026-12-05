@@ -2,7 +2,14 @@
 
 **Aspiring AI Engineer · Undergraduate Researcher · Information & Communication Engineering**
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/](https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/waliulislamnabil-crypto](https://github.com/waliulislamnabil-crypto)">     \<img src="[https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square\&logo=github)" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/waliulislamnabil-crypto">
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
