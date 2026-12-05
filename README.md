@@ -3,7 +3,20 @@
 **Aspiring AI Engineer | Undergraduate Researcher**
 Information & Communication Engineering · Daffodil International University
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/](https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/nabilwaliul](https://github.com/nabilwaliul)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.facebook.com/nabil.islam.71271](https://www.facebook.com/nabil.islam.71271)">     \<img src="[https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" alt="Facebook" />   \</a>   \<a href="[https://x.com/NABILefts](https://x.com/NABILefts)">     \<img src="[https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-000000?style=flat-square\&logo=x\&logoColor=white)" alt="X" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/nabilwaliul">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/nabil.islam.71271">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/NABILefts">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
 
 ---
 
