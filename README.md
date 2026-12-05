@@ -77,11 +77,12 @@ An Arduino-based autonomous robotics project using an IR sensor array and motor 
 
 ## GitHub Statistics
 
+## GitHub Statistics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=waliulislamnabil-crypto&show_icons=true&hide_border=true&theme=transparent" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=waliulislamnabil-crypto&show_icons=true&hide_border=true&theme=transparent" width="48%" alt="GitHub Statistics" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waliulislamnabil-crypto&layout=compact&hide_border=true&theme=transparent" width="48%" alt="Top Languages" />
 </p>
-
 
 
 ## Connect
