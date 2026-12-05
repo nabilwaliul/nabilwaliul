@@ -4,10 +4,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/">
-    <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/waliulislamnabil-crypto">
-    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/nabil.islam.71271">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/NABILefts">
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
   </a>
 </p>
 
@@ -71,30 +77,32 @@ An Arduino-based autonomous robotics project using an IR sensor array and motor 
 
 ## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=waliulislamnabil-crypto&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=waliulislamnabil-crypto\&show_icons=true\&hide_border=true\&theme=transparent)" width="48%" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=waliulislamnabil-crypto&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=waliulislamnabil-crypto\&layout=compact\&hide_border=true\&theme=transparent)" width="48%" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=waliulislamnabil-crypto&show_icons=true&hide_border=true&theme=transparent" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waliulislamnabil-crypto&layout=compact&hide_border=true&theme=transparent" width="48%" alt="Top Languages" />
+</p>
 
 ## Connect
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/](https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.facebook.com/nabil.islam.71271](https://www.facebook.com/nabil.islam.71271)">
-&#x20;   \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/itsnabil10](https://www.instagram.com/itsnabil10)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=flat-square\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://x.com/NABILefts](https://x.com/NABILefts)">
-&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=flat-square\&logo=x\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+## Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/waliul-islam-nabil-956a9a376/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/waliulislamnabil-crypto">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/nabil.islam.71271">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/NABILefts">
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning continuously. Engineering intelligently. Exploring what's next.\</i>
-\</p>
+<p align="center">
+  <i>Learning continuously. Engineering intelligently. Exploring what's next.</i>
+</p>
