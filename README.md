@@ -79,31 +79,7 @@ Interested in building practical AI applications using Large Language Models (LL
   <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
 </p>
 
-## Selected Projects
 
-### AquaSense
-
-IoT-based water quality monitoring system for sensor data collection and remote monitoring.
-
-`IoT` `Embedded Systems` `Sensor Integration`
-
-### SoilSense
-
-Smart soil monitoring system integrating environmental sensors with IoT technologies.
-
-`IoT` `Environmental Monitoring` `Embedded Systems`
-
-### Ultimate RAG
-
-Learning and implementation repository exploring Retrieval-Augmented Generation workflows.
-
-`LLM` `LangChain` `RAG`
-
-### Line Following Robot
-
-Arduino-based autonomous robot using an IR sensor array and motor driver, with PID control concepts.
-
-`Robotics` `Arduino` `Control Systems`
 
 ## Connect
 
